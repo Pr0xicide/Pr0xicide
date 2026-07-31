@@ -28,6 +28,7 @@ Currently both a software developer and a growing artist.
 - [CLM Business](./certificates/CLM%20Business%20Certification.pdf)
 - [CLM Technical](./certificates/CLM%20Technical%20Certification.pdf)
 - [Vault PromoMats Review and Approval Certification](./certificates/Vault%20PromoMats%20Review%20and%20Approval%20Certification.pdf)
+- [Veeva Vault CRM Enablement](./certificates/Veeva%20Vault%20CRM%20Enablement.pdf)
 
 ## Hobbies/Interests
 
